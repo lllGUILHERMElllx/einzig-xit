@@ -8,7 +8,7 @@ local CONFIG = {
 
     ArtworkAssetId = "",
     HeaderArtworkAssetId = "107860051763690",
-    MonogramAssetId = "89835230707877",
+    MonogramAssetId = "114997950638073",
     InstagramLogoAssetId = "",
     DiscordLogoAssetId = "",
     InstagramProfileUrl = "https://www.instagram.com/zerox_zl/",
@@ -864,9 +864,7 @@ end
 
 function Build.emblem(parent,size,position)
     local holder=create("Frame",{Size=UDim2.fromOffset(size,size),Position=position or UDim2.new(),BackgroundTransparency=1},parent)
-    local fallback=textLabel(holder,"E",UDim2.fromScale(1,1),nil,size*0.85,Palette.light)
-    fallback.Font=Enum.Font.Garamond fallback.TextXAlignment=Enum.TextXAlignment.Center
-    Build.asset(holder,"MonogramAssetId",UDim2.fromScale(1,1),nil,Enum.ScaleType.Fit,fallback)
+    Build.asset(holder,"MonogramAssetId",UDim2.fromScale(1,1),nil,Enum.ScaleType.Fit)
     return holder
 end
 
